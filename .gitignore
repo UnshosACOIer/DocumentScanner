@@ -1,0 +1,6 @@
+*.jpg
+*.png
+scan_history.txt
+build/
+DocumentScanner
+.DS_Store
